@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Donatip — Slide Presentasi (ID)</title>
+
+    <link rel="stylesheet" href="../../dist/reset.css">
+    <link rel="stylesheet" href="../../dist/reveal.css">
+    <link rel="stylesheet" href="../../dist/theme/black.css">
+    <link rel="stylesheet" href="../../plugin/highlight/monokai.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+
+    <style>
+      :root {
+        --r-main-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+        --r-heading-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+        --r-heading-text-transform: none;
+        --r-main-font-size: 34px;
+        --r-heading-letter-spacing: -0.02em;
+        --r-heading-color: #f8f6f0;
+        --r-main-color: #f0eee9;
+        --r-link-color: #f4d35e;
+        --r-link-color-hover: #ffe58a;
+        --r-background-color: #0b0b0f;
+      }
+
+      .reveal {
+        background: radial-gradient(circle at top left, rgba(255, 200, 87, 0.08), transparent 40%),
+          radial-gradient(circle at 20% 80%, rgba(76, 201, 240, 0.08), transparent 45%),
+          #0b0b0f;
+      }
+
+      .title-kicker {
+        font-size: 0.9em;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #f4d35e;
+      }
+
+      .subtitle {
+        font-size: 0.95em;
+        color: #cfcac1;
+      }
+
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 18px;
+      }
+
+      .tag {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 0.65em;
+        color: #e7e3da;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+        text-align: left;
+        align-items: start;
+      }
+
+      .split ul {
+        margin: 0;
+      }
+
+      .metric {
+        font-size: 1.2em;
+        font-weight: 600;
+        color: #f4d35e;
+      }
+
+      .note {
+        color: #b8b3aa;
+        font-size: 0.75em;
+      }
+
+      .screen img {
+        max-height: 520px;
+        border-radius: 16px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      }
+
+      @media (max-width: 900px) {
+        .split {
+          grid-template-columns: 1fr;
+        }
+
+        .screen img {
+          max-height: 380px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <p class="title-kicker">Studi Kasus Produk</p>
+          <h1>Donatip</h1>
+          <p class="subtitle">Tip sekali bayar untuk kreator di Indonesia — simpel, lokal, dan andal.</p>
+          <div class="tag-list">
+            <span class="tag">Next.js App Router</span>
+            <span class="tag">Prisma + Postgres</span>
+            <span class="tag">Pembayaran Midtrans</span>
+            <span class="tag">Tailwind + shadcn/ui</span>
+          </div>
+          <aside class="notes">
+            Buka dengan 1 kalimat misi dan fokus pasar (Indonesia + pembayaran lokal).
+          </aside>
+        </section>
+
+        <section>
+          <h2>Masalah & Peluang</h2>
+          <div class="split">
+            <div>
+              <p class="metric">Kreator butuh dukungan satu kali yang cepat dan terpercaya</p>
+              <ul>
+                <li>Friction tinggi menurunkan konversi tip.</li>
+                <li>Metode pembayaran lokal krusial.</li>
+                <li>Kreator butuh visibilitas payout yang jelas.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="metric">Tujuan</p>
+              <p>Menyediakan alur tip yang simpel dengan pembayaran yang robust dan dashboard kreator.</p>
+              <p class="note">MVP dibuat untuk internal testing dan belajar integrasi pembayaran.</p>
+            </div>
+          </div>
+          <aside class="notes">
+            Fokus pada konversi + trust + payout clarity.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Gambaran Produk</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Halaman kreator publik untuk supporter.</li>
+                <li>Dashboard kreator untuk analitik & payout.</li>
+                <li>Monitor pembayaran internal untuk keandalan.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Onboarding untuk setup profil.</li>
+                <li>Social links + feed supporter.</li>
+                <li>Receipt via notifikasi email.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Ringkas tiga surface: halaman publik, dashboard kreator, tooling internal.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Alur Utama Pengguna</h2>
+          <div class="split">
+            <div>
+              <h3>Supporter</h3>
+              <p>Buka halaman kreator → pilih nominal → bayar → terima email.</p>
+            </div>
+            <div>
+              <h3>Kreator</h3>
+              <p>Onboarding → atur profil → terima tip → ajukan payout.</p>
+            </div>
+          </div>
+          <p class="note">Internal view: pantau pembayaran dan status payout.</p>
+          <aside class="notes">
+            Jalankan alur supporter dulu, lalu alur kreator; sebutkan internal ops singkat.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Highlight Fitur</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Total dashboard, tip terbaru, top supporter.</li>
+                <li>Alur request payout + tracking saldo.</li>
+                <li>Redesign halaman kreator + social links.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Tabel payment + webhook idempotent.</li>
+                <li>UI monitoring internal dengan filter.</li>
+                <li>Fondasi konten lokal (EN + ID).</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Cepat saja: dashboard, payout, payment reliability, dan i18n.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Pembayaran & Keandalan</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Alur Midtrans-first dengan mapping status.</li>
+                <li>Webhook idempotent untuk retry aman.</li>
+                <li>Guardrail transisi status.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Payment monitor dengan allowlist.</li>
+                <li>Filter creator, status, tanggal.</li>
+                <li>Visibilitas internal untuk rekonsiliasi.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Tekankan reliability: idempotent + guard transisi status.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Pengalaman Kreator</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Halaman kreator didesain ulang untuk trust.</li>
+                <li>Social links + feed supporter terbaru.</li>
+                <li>Onboarding dengan guardrails.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Payouts MVP dengan update saldo.</li>
+                <li>Proses admin manual untuk keamanan.</li>
+                <li>Share widget untuk distribusi.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Fokus pada trust signal dan safety-first di payout.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Internationalization & Notifikasi</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Infrastruktur next-intl siap.</li>
+                <li>Berkas pesan Inggris + Indonesia.</li>
+                <li>Lanjutan: terjemahan layar lain.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Email receipt saat pembayaran selesai.</li>
+                <li>Rencana retry + tracking delivery.</li>
+                <li>Email log untuk aksi admin.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Sebut progress i18n dan receipt email; rencana tracking delivery.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Tech Stack & Arsitektur</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Next.js App Router + React 19.</li>
+                <li>Tailwind CSS v4 + shadcn/ui.</li>
+                <li>Prisma + PostgreSQL.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>better-auth untuk auth.</li>
+                <li>Server actions + route handlers.</li>
+                <li>Services typed di lib/.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Ringkas stack utama dan alasan: cepat, type-safe, maintainable.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Status Saat Ini (Jan 2026)</h2>
+          <ul>
+            <li>Fondasi MVP selesai: onboarding, landing, dashboard.</li>
+            <li>Payment reliability + internal monitor complete.</li>
+            <li>Payouts MVP diimplementasi (menunggu QA).</li>
+            <li>i18n fase 1 selesai, terjemahan berlanjut.</li>
+            <li>Email receipt sebagian selesai.</li>
+          </ul>
+          <aside class="notes">
+            Tegaskan momentum: apa yang sudah selesai dan apa yang sedang berjalan.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Roadmap & Next Steps</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Logging webhook + tes terstruktur.</li>
+                <li>Lengkapi terjemahan + formatting.</li>
+                <li>Retry email + delivery tracking.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Activity page + QA verification.</li>
+                <li>Refine workflow payout processing.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Tautkan next steps dengan value bisnis: reliability dan scale.
+          </aside>
+        </section>
+
+        <section>
+          <section>
+            <h2>Tampilan Produk</h2>
+            <p class="subtitle">Tekan tombol bawah untuk melihat layar satu per satu.</p>
+            <aside class="notes">
+              Transisi cepat: tunjukkan layar utama dalam 30–60 detik.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Landing Page</h3>
+            <img src="./screencapture-tip-katon-dev-2026-01-30-08_01_58.jpg" alt="Landing page" />
+            <aside class="notes">
+              Sorot copy fokus Indonesia dan CTA yang jelas.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Onboarding</h3>
+            <img src="./screencapture-tip-katon-dev-onboarding-welcome-2026-01-30-08_04_22.jpg" alt="Onboarding" />
+            <aside class="notes">
+              Jelaskan persistensi onboarding dan guardrail akses.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Halaman Kreator</h3>
+            <img src="./screencapture-tip-katon-dev-donatip-2026-01-30-08_05_55.jpg" alt="Creator page" />
+            <aside class="notes">
+              Tunjukkan redesign visual dan social proof.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Dashboard</h3>
+            <img src="./screencapture-tip-katon-dev-dashboard-2026-01-30-08_05_23.jpg" alt="Dashboard" />
+            <aside class="notes">
+              Sorot totals, aktivitas, dan status payout.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Monitor Pembayaran Internal</h3>
+            <img src="./screencapture-tip-katon-dev-payments-2026-01-30-08_07_07.jpg" alt="Payments monitor" />
+            <aside class="notes">
+              Jelaskan alat internal untuk rekonsiliasi dan debugging.
+            </aside>
+          </section>
+        </section>
+
+        <section>
+          <h2>Dampak & Takeaways</h2>
+          <ul>
+            <li>Membangun MVP tip yang andal dengan pembayaran lokal.</li>
+            <li>Pengalaman kreator kuat + safety tooling internal.</li>
+            <li>Fondasi siap untuk growth dan lokalisasi.</li>
+          </ul>
+          <p class="subtitle">Terima kasih — siap demo atau diskusi detail.</p>
+          <aside class="notes">
+            Penutup: ringkas impact dan ajak tanya jawab.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="../../dist/reveal.js"></script>
+    <script src="../../plugin/notes/notes.js"></script>
+    <script src="../../plugin/markdown/markdown.js"></script>
+    <script src="../../plugin/highlight/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        showHiddenSlides: true,
+        slideNumber: "c/t",
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
+    </script>
+  </body>
+</html>

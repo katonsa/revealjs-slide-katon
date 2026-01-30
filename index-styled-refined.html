@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>Name - Project Highlights</title>
+
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<link rel="stylesheet" href="dist/theme/black.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+
+		<!-- Custom styling for portfolio deck -->
+		<style>
+			:root {
+				--r-main-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+				--r-heading-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+				--r-heading-text-transform: none;
+				--r-heading-letter-spacing: -0.02em;
+				--r-main-font-size: 34px;
+				--r-heading-color: #f7f4ee;
+				--r-main-color: #eae5dc;
+				--r-link-color: #f4d35e;
+				--r-link-color-hover: #ffe58a;
+				--r-background-color: #0b0b0f;
+			}
+
+			.reveal {
+				background: radial-gradient(circle at top left, rgba(255, 200, 87, 0.08), transparent 40%),
+					radial-gradient(circle at 20% 80%, rgba(76, 201, 240, 0.08), transparent 45%),
+					#0b0b0f;
+			}
+
+			.reveal h1, .reveal h2, .reveal h3 {
+				text-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+			}
+
+			.reveal section img {
+				border-radius: 14px;
+				box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+			}
+
+			.reveal ul {
+				line-height: 1.45;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section>
+					<h1>Name</h1>
+					<p>Web developer with backend focus</p>
+					<ul>
+						<li>Informatics Engineering graduate</li>
+						<li>Built end-to-end web apps</li>
+					</ul>
+				</section>
+				<section>
+					<p>Project Spotlight</p>
+					<h1>CI4 CRUD Blog</h1>
+					<p>Role‑based admin + public blog built with CodeIgniter 4</p>
+					<p>PHP 8.1 · CodeIgniter 4 · MySQL · RBAC</p>
+					<aside class="notes">
+						30–40s: One‑line problem/solution, scope, and why CI4 fits (fast MVC + clear routing).
+						Mention public blog + admin panel in one breath.
+					</aside>
+				</section>
+				<section>
+					<h2>What I built</h2>
+					<div class="r-hstack">
+						<div>
+							<ul>
+								<li>Session auth + protected admin routes.</li>
+								<li>Roles: admin vs writer.</li>
+								<li>Posts CRUD + draft/publish.</li>
+							</ul>
+						</div>
+						<div>
+							<ul>
+								<li>Auto unique slugs.</li>
+								<li>User management + roles.</li>
+							</ul>
+						</div>
+					</div>
+					<aside class="notes">
+						50–70s: Emphasize auth + RBAC, then CRUD flow.
+						Call out slug generation as a UX improvement and data integrity detail.
+					</aside>
+				</section>
+				<section>
+					<section>
+						<h2>Product Screens</h2>
+						<p>Press down to view each screen.</p>
+						<aside class="notes">
+							10s: Set expectation that each down arrow is a different part of the product.
+						</aside>
+					</section>
+					<section>
+						<h2>Public Home</h2>
+						<img src="images/home.png" alt="Public homepage list" />
+						<aside class="notes">
+							10s: Show recent posts list and author names; mention only published posts visible.
+						</aside>
+					</section>
+					<section>
+						<h2>Post Detail</h2>
+						<img src="images/blog-post.png" alt="Blog post detail page" />
+						<aside class="notes">
+							10s: Point out clean URL (slug) and content rendering.
+						</aside>
+					</section>
+					<section>
+						<h2>Admin Dashboard</h2>
+						<img src="images/admin-dashboard.png" alt="Admin dashboard" />
+						<aside class="notes">
+							15s: Show stats (total/published/draft) and role‑gated access.
+						</aside>
+					</section>
+					<aside class="notes">
+						30–40s: Walk through public view then admin dashboard; keep it moving.
+					</aside>
+				</section>
+
+				<section>
+					<p>Project Spotlight</p>
+					<h1>Donatip</h1>
+					<p>One‑time tips for creators in Indonesia</p>
+					<p>Next.js App Router · Prisma + Postgres · Midtrans · Tailwind + shadcn/ui</p>
+					<p>Fast, trusted tipping with clear payout visibility.</p>
+				</section>
+				<section>
+					<h2>Key Features</h2>
+					<ul>
+						<li>Creator dashboard: totals, tips, top supporters.</li>
+						<li>Payout requests + balance tracking.</li>
+						<li>Idempotent webhooks + payment monitor.</li>
+						<li>Creator page: socials + supporter feed.</li>
+					</ul>
+				</section>
+				<section>
+					<section>
+						<h2>Donatip Screens</h2>
+						<p>Press down to view each screen.</p>
+						<aside class="notes">
+							Assets: @projects/donatip
+						</aside>
+					</section>
+					<section>
+						<h3>Landing Page</h3>
+						<img src="projects/donatip/screencapture-tip-katon-dev-2026-01-30-08_01_58.jpg" alt="Landing page" />
+					</section>
+					<section>
+						<h3>Creator Page</h3>
+						<img src="projects/donatip/screencapture-tip-katon-dev-donatip-2026-01-30-08_05_55.jpg" alt="Creator page" />
+					</section>
+				</section>
+			
+			<section>
+				<p>Project Spotlight</p>
+				<h1>Shortie</h1>
+				<p>Fast URL shortener with aliases, security options, and analytics</p>
+				<p>Fastify + TypeScript · Prisma · React + Vite · Tailwind</p>
+				<aside class="notes">
+					20–25s: One-line summary + tech stack.
+				</aside>
+			</section>
+			<section>
+				<h2>Key Features</h2>
+				<ul>
+					<li>Custom alias, password, expiry.</li>
+					<li>Dashboard: search, filters, edits.</li>
+					<li>Analytics: clicks, referrers, devices.</li>
+				</ul>
+				<aside class="notes">
+					25–30s: Hit 3 features, keep it moving.
+				</aside>
+			</section>
+			<section>
+				<section>
+					<h2>Shortie Screens</h2>
+					<p>Press down to view each screen.</p>
+					<aside class="notes">
+						Assets: @projects/shortie
+						10s: Transition into the Shortie UI highlights.
+					</aside>
+				</section>
+				<section>
+					<h3>Landing Page</h3>
+					<img src="projects/shortie/screencapture-s-katon-dev-2026-01-30-08_08_33.jpg" alt="Shortie landing page" />
+					<aside class="notes">
+						10s: Show the create form and options drawer.
+					</aside>
+				</section>
+				<section>
+					<h3>Dashboard</h3>
+					<img src="projects/shortie/screencapture-s-katon-dev-dashboard-2026-01-30-08_09_39.jpg" alt="Shortie dashboard" />
+					<aside class="notes">
+						10–15s: Point to search/filter and link actions.
+					</aside>
+				</section>
+				<section>
+					<h3>Analytics</h3>
+					<img src="projects/shortie/screencapture-s-katon-dev-dashboard-links-analytics-2026-01-30-08_08_54.jpg" alt="Shortie analytics" />
+					<aside class="notes">
+						10–15s: Highlight the chart and top referrers/devices.
+					</aside>
+				</section>
+			</section>
+</div>
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="plugin/notes/notes.js"></script>
+		<script src="plugin/markdown/markdown.js"></script>
+		<script src="plugin/highlight/highlight.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+				showHiddenSlides: true,
+
+				slideNumber: 'c/t',
+
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+			});
+		</script>
+	</body>
+</html>

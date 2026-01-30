@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Shortie — Product Slides (EN)</title>
+
+    <link rel="stylesheet" href="../../dist/reset.css">
+    <link rel="stylesheet" href="../../dist/reveal.css">
+    <link rel="stylesheet" href="../../dist/theme/black.css">
+    <link rel="stylesheet" href="../../plugin/highlight/monokai.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+
+    <style>
+      :root {
+        --r-main-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+        --r-heading-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+        --r-heading-text-transform: none;
+        --r-main-font-size: 34px;
+        --r-heading-letter-spacing: -0.02em;
+        --r-heading-color: #eef9ff;
+        --r-main-color: #e5f3ff;
+        --r-link-color: #5eead4;
+        --r-link-color-hover: #99f6e4;
+        --r-background-color: #060c12;
+      }
+
+      .reveal {
+        background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.14), transparent 40%),
+          radial-gradient(circle at 80% 70%, rgba(45, 212, 191, 0.1), transparent 45%),
+          #060c12;
+      }
+
+      .title-kicker {
+        font-size: 0.9em;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #5eead4;
+      }
+
+      .subtitle {
+        font-size: 0.95em;
+        color: #b9d4ea;
+      }
+
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 18px;
+      }
+
+      .tag {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 0.65em;
+        color: #d7e7f7;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+        text-align: left;
+        align-items: start;
+      }
+
+      .split ul {
+        margin: 0;
+      }
+
+      .metric {
+        font-size: 1.2em;
+        font-weight: 600;
+        color: #5eead4;
+      }
+
+      .note {
+        color: #9bb6cc;
+        font-size: 0.75em;
+      }
+
+      .screen img {
+        max-height: 520px;
+        border-radius: 16px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      }
+
+      @media (max-width: 900px) {
+        .split {
+          grid-template-columns: 1fr;
+        }
+
+        .screen img {
+          max-height: 380px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <p class="title-kicker">Product Case Study</p>
+          <h1>Shortie</h1>
+          <p class="subtitle">Fast URL shortener with aliases, security options, and analytics.</p>
+          <div class="tag-list">
+            <span class="tag">Fastify + TypeScript</span>
+            <span class="tag">Prisma + PostgreSQL</span>
+            <span class="tag">React + Vite</span>
+            <span class="tag">Tailwind + shadcn/ui</span>
+          </div>
+          <aside class="notes">
+            20s: One-line mission and what makes Shortie unique (aliases + analytics + security options).
+          </aside>
+        </section>
+
+        <section>
+          <h2>Problem & Goal</h2>
+          <div class="split">
+            <div>
+              <p class="metric">Sharing links is messy and untracked</p>
+              <ul>
+                <li>Long URLs look unprofessional.</li>
+                <li>Teams need simple link management.</li>
+                <li>Basic analytics are missing for most shared links.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="metric">Goal</p>
+              <p>Create short links fast, protect them when needed, and give clear analytics.</p>
+              <p class="note">Built as a portfolio-ready full-stack product.</p>
+            </div>
+          </div>
+          <aside class="notes">
+            25s: Frame the pain points and the clear product goal.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Product Overview</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Public landing page to create short links.</li>
+                <li>Optional alias, password, and expiry date.</li>
+                <li>Instant redirect with click tracking.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Dashboard for managing links.</li>
+                <li>Search, status filter, pagination.</li>
+                <li>Analytics view with charts.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            25s: Highlight the end-to-end flow from create to analytics.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Core User Journeys</h2>
+          <div class="split">
+            <div>
+              <h3>Visitor</h3>
+              <p>Open short link → redirect → click recorded.</p>
+            </div>
+            <div>
+              <h3>User</h3>
+              <p>Sign in → create/manage links → view analytics.</p>
+            </div>
+          </div>
+          <aside class="notes">
+            20s: Emphasize the two personas: public visitor vs authenticated user.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Feature Highlights</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Short code generator with safe alphabet.</li>
+                <li>Custom alias validation + reserved keywords.</li>
+                <li>Password protection and expiry handling.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Click count and last-visit tracking.</li>
+                <li>Analytics: referrers, devices, browsers, OS.</li>
+                <li>Editable links with soft delete.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            30s: Pick 2-3 differentiators (security + analytics + management).
+          </aside>
+        </section>
+
+        <section>
+          <h2>Security & Validation</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Alias pattern enforcement (4-32 chars).</li>
+                <li>Reserved keyword blocklist.</li>
+                <li>BCrypt password hashing (configurable cost).</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Expiry handled with 410 responses.</li>
+                <li>Better Auth sessions for API access.</li>
+                <li>Public allowlist for link creation only.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            25s: Show you thought about edge cases and access control.
+          </aside>
+        </section>
+
+        <section>
+          <h2>API Surface</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>POST /api/v1/links</li>
+                <li>GET /api/v1/links</li>
+                <li>GET /api/v1/links/:id</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>PATCH /api/v1/links/:id</li>
+                <li>DELETE /api/v1/links/:id</li>
+                <li>GET /api/v1/links/:id/analytics</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            20s: Quick API overview, emphasize that it is consistent and typed.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Architecture & Stack</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Fastify + TypeScript API.</li>
+                <li>Prisma ORM with PostgreSQL schema.</li>
+                <li>Better Auth for sessions.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>React + Vite SPA frontend.</li>
+                <li>Tailwind + shadcn/ui components.</li>
+                <li>Chart.js for analytics visuals.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="note">Backend can serve the SPA build with static hosting and fallback routing.</p>
+          <aside class="notes">
+            25s: Emphasize full-stack ownership and monorepo workflow.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Data Model</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>User, Session, Account, Verification for auth.</li>
+                <li>Url: shortCode, customAlias, passwordHash, expiresAt.</li>
+                <li>Metadata fields for preview info.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Click: visitedAt, referrer, device, browser, OS.</li>
+                <li>Unique visitor tracking via IP + user agent.</li>
+                <li>Indexes for fast analytics queries.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            25s: Call out the analytics-friendly Click table design.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Demo Flow</h2>
+          <ol>
+            <li>Create a link on Home (alias, expiry, password).</li>
+            <li>Open the short link to show redirect + tracking.</li>
+            <li>Login and show dashboard search/filter.</li>
+            <li>Open analytics to highlight charts.</li>
+          </ol>
+          <p class="note">Total time: 3-5 minutes.</p>
+          <aside class="notes">
+            15s: Set expectation for the live demo sequence.
+          </aside>
+        </section>
+
+        <section>
+          <section>
+            <h2>Product Screens</h2>
+            <p class="subtitle">Press down to view each screen.</p>
+            <aside class="notes">
+              10s: Transition into visual walkthrough.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Landing Page</h3>
+            <img src="./screencapture-s-katon-dev-2026-01-30-08_08_33.jpg" alt="Landing page" />
+            <aside class="notes">
+              15s: Show the create form and options drawer.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Short Link Result</h3>
+            <img src="./screencapture-s-katon-dev-2026-01-30-08_09_21.jpg" alt="Short link result" />
+            <aside class="notes">
+              10s: Show copy + open buttons and expiry tag if set.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Dashboard</h3>
+            <img src="./screencapture-s-katon-dev-dashboard-2026-01-30-08_09_39.jpg" alt="Dashboard" />
+            <aside class="notes">
+              20s: Show search, status filters, edit/delete actions.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Analytics</h3>
+            <img src="./screencapture-s-katon-dev-dashboard-links-analytics-2026-01-30-08_08_54.jpg" alt="Analytics" />
+            <aside class="notes">
+              20s: Highlight bucket switch and top referrers/devices.
+            </aside>
+          </section>
+        </section>
+
+        <section>
+          <h2>Takeaways & Next Steps</h2>
+          <ul>
+            <li>Production-ready architecture for a modern shortener.</li>
+            <li>Clear UX for both public and authenticated flows.</li>
+            <li>Next: QR endpoint, email notifications, geo enrichment.</li>
+          </ul>
+          <p class="subtitle">Thanks. Happy to demo or discuss details.</p>
+          <aside class="notes">
+            20s: Wrap up and invite questions.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="../../dist/reveal.js"></script>
+    <script src="../../plugin/notes/notes.js"></script>
+    <script src="../../plugin/markdown/markdown.js"></script>
+    <script src="../../plugin/highlight/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        showHiddenSlides: true,
+        slideNumber: "c/t",
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
+    </script>
+  </body>
+</html>

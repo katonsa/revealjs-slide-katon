@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Donatip — Product Slides (EN)</title>
+
+    <link rel="stylesheet" href="../../dist/reset.css">
+    <link rel="stylesheet" href="../../dist/reveal.css">
+    <link rel="stylesheet" href="../../dist/theme/black.css">
+    <link rel="stylesheet" href="../../plugin/highlight/monokai.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+
+    <style>
+      :root {
+        --r-main-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+        --r-heading-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+        --r-heading-text-transform: none;
+        --r-main-font-size: 34px;
+        --r-heading-letter-spacing: -0.02em;
+        --r-heading-color: #f8f6f0;
+        --r-main-color: #f0eee9;
+        --r-link-color: #f4d35e;
+        --r-link-color-hover: #ffe58a;
+        --r-background-color: #0b0b0f;
+      }
+
+      .reveal {
+        background: radial-gradient(circle at top left, rgba(255, 200, 87, 0.08), transparent 40%),
+          radial-gradient(circle at 20% 80%, rgba(76, 201, 240, 0.08), transparent 45%),
+          #0b0b0f;
+      }
+
+      .title-kicker {
+        font-size: 0.9em;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #f4d35e;
+      }
+
+      .subtitle {
+        font-size: 0.95em;
+        color: #cfcac1;
+      }
+
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 18px;
+      }
+
+      .tag {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 0.65em;
+        color: #e7e3da;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+        text-align: left;
+        align-items: start;
+      }
+
+      .split ul {
+        margin: 0;
+      }
+
+      .metric {
+        font-size: 1.2em;
+        font-weight: 600;
+        color: #f4d35e;
+      }
+
+      .note {
+        color: #b8b3aa;
+        font-size: 0.75em;
+      }
+
+      .screen img {
+        max-height: 520px;
+        border-radius: 16px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      }
+
+      @media (max-width: 900px) {
+        .split {
+          grid-template-columns: 1fr;
+        }
+
+        .screen img {
+          max-height: 380px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <p class="title-kicker">Product Case Study</p>
+          <h1>Donatip</h1>
+          <p class="subtitle">One-time tips for creators in Indonesia — simple, local, and reliable.</p>
+          <div class="tag-list">
+            <span class="tag">Next.js App Router</span>
+            <span class="tag">Prisma + Postgres</span>
+            <span class="tag">Midtrans Payments</span>
+            <span class="tag">Tailwind + shadcn/ui</span>
+          </div>
+          <aside class="notes">
+            Open with a one-line mission and the market focus (Indonesia + local payments).
+          </aside>
+        </section>
+
+        <section>
+          <h2>Problem & Opportunity</h2>
+          <div class="split">
+            <div>
+              <p class="metric">Creators need fast, trusted one-time support</p>
+              <ul>
+                <li>High friction kills conversion on tips.</li>
+                <li>Local payment methods matter in Indonesia.</li>
+                <li>Creators want clear payout visibility.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="metric">Goal</p>
+              <p>Deliver a simple tipping flow with robust payments and a creator-focused dashboard.</p>
+              <p class="note">MVP built for internal testing and payment integration learning.</p>
+            </div>
+          </div>
+          <aside class="notes">
+            Anchor on conversion + trust + payout clarity.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Product Overview</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Public creator page for supporters.</li>
+                <li>Creator dashboard for analytics & payouts.</li>
+                <li>Internal payment monitor for reliability.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Onboarding flow to set up profiles.</li>
+                <li>Social links + supporter feed.</li>
+                <li>Receipts via email notifications.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Summarize the three surfaces: public page, creator dashboard, internal tooling.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Core User Journeys</h2>
+          <div class="split">
+            <div>
+              <h3>Supporter</h3>
+              <p>Visit creator page → choose amount → pay → receive receipt.</p>
+            </div>
+            <div>
+              <h3>Creator</h3>
+              <p>Onboard → customize profile → receive tips → request payout.</p>
+            </div>
+          </div>
+          <p class="note">Internal view: monitor payments and payout status.</p>
+          <aside class="notes">
+            Walk through the supporter flow first, then creator flow; mention internal ops briefly.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Feature Highlights</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Dashboard totals, recent tips, top supporters.</li>
+                <li>Payout request flow with balance tracking.</li>
+                <li>Creator page redesign with social links.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Payment table + idempotent webhooks.</li>
+                <li>Internal monitoring UI with filters.</li>
+                <li>Localized content foundation (EN + ID).</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Keep it brisk: hit dashboard, payouts, payments reliability, and i18n foundation.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Payments & Reliability</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Midtrans-first workflow with status mapping.</li>
+                <li>Webhook idempotency for safe retries.</li>
+                <li>State transition guardrails.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Payment monitor gated by allowlist.</li>
+                <li>Filters by creator, status, date range.</li>
+                <li>Internal visibility for reconciliation.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Emphasize reliability: idempotent webhooks + monitored state transitions.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Creator Experience</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Redesigned creator page for trust.</li>
+                <li>Social links + recent supporters feed.</li>
+                <li>Onboarding persistence and guardrails.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Payouts MVP with balance updates.</li>
+                <li>Manual admin processing for safety.</li>
+                <li>Share widget for distribution.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Call out creator trust signals and payout safety-first approach.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Internationalization & Notifications</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>next-intl infrastructure ready.</li>
+                <li>English + Indonesian message files.</li>
+                <li>More screens in progress.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Receipt email on payment completion.</li>
+                <li>Planned retries + delivery tracking.</li>
+                <li>Email logs for future admin actions.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Mention i18n progress and email receipts; note planned delivery tracking.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Tech Stack & Architecture</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Next.js App Router + React 19.</li>
+                <li>Tailwind CSS v4 + shadcn/ui.</li>
+                <li>Prisma + PostgreSQL.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>better-auth for auth flows.</li>
+                <li>Server actions + route handlers.</li>
+                <li>Typed services in lib/.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Keep it concise: mention App Router, Prisma, and auth choice.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Current Status (Jan 2026)</h2>
+          <ul>
+            <li>MVP foundations done: onboarding, landing, dashboard.</li>
+            <li>Payment reliability and internal monitor complete.</li>
+            <li>Payouts MVP implemented (pending QA).</li>
+            <li>i18n phase 1 complete, translations ongoing.</li>
+            <li>Email receipts partially complete.</li>
+          </ul>
+          <aside class="notes">
+            Reinforce momentum and what's done vs. in progress.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Roadmap & Next Steps</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Structured webhook logging + tests.</li>
+                <li>Complete translations + formatting.</li>
+                <li>Email retries + delivery tracking.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Activity page + QA verification.</li>
+                <li>Refine payout processing workflow.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            Set up the ask: what I would focus on next if hired.
+          </aside>
+        </section>
+
+        <section>
+          <section>
+            <h2>Product Screens</h2>
+            <p class="subtitle">Press down to view each screen.</p>
+            <aside class="notes">
+              Quick transition: show key screens in 30–60 seconds.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Landing Page</h3>
+            <img src="./screencapture-tip-katon-dev-2026-01-30-08_01_58.jpg" alt="Landing page" />
+            <aside class="notes">
+              Highlight Indonesian-market copy and clear CTA hierarchy.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Onboarding</h3>
+            <img src="./screencapture-tip-katon-dev-onboarding-welcome-2026-01-30-08_04_22.jpg" alt="Onboarding" />
+            <aside class="notes">
+              Mention onboarding persistence and guardrails to prevent broken flows.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Creator Page</h3>
+            <img src="./screencapture-tip-katon-dev-donatip-2026-01-30-08_05_55.jpg" alt="Creator page" />
+            <aside class="notes">
+              Call out the visual redesign and social proof elements.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Dashboard</h3>
+            <img src="./screencapture-tip-katon-dev-dashboard-2026-01-30-08_05_23.jpg" alt="Dashboard" />
+            <aside class="notes">
+              Point to totals, recent tips, and payout status visibility.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Internal Payments Monitor</h3>
+            <img src="./screencapture-tip-katon-dev-payments-2026-01-30-08_07_07.jpg" alt="Payments monitor" />
+            <aside class="notes">
+              Show how internal tools enable reconciliation and debugging.
+            </aside>
+          </section>
+        </section>
+
+        <section>
+          <h2>Impact & Takeaways</h2>
+          <ul>
+            <li>Built a reliable tipping MVP with local payments.</li>
+            <li>Strong creator experience + internal safety tooling.</li>
+            <li>Scalable foundation for growth and localization.</li>
+          </ul>
+          <p class="subtitle">Thanks — happy to demo or discuss details.</p>
+          <aside class="notes">
+            Close with impact and invite questions or a short demo.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="../../dist/reveal.js"></script>
+    <script src="../../plugin/notes/notes.js"></script>
+    <script src="../../plugin/markdown/markdown.js"></script>
+    <script src="../../plugin/highlight/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        showHiddenSlides: true,
+        slideNumber: "c/t",
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
+    </script>
+  </body>
+</html>

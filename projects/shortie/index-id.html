@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Shortie — Slide Produk (ID)</title>
+
+    <link rel="stylesheet" href="../../dist/reset.css">
+    <link rel="stylesheet" href="../../dist/reveal.css">
+    <link rel="stylesheet" href="../../dist/theme/black.css">
+    <link rel="stylesheet" href="../../plugin/highlight/monokai.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+
+    <style>
+      :root {
+        --r-main-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+        --r-heading-font: "Space Grotesk", "IBM Plex Sans", sans-serif;
+        --r-heading-text-transform: none;
+        --r-main-font-size: 34px;
+        --r-heading-letter-spacing: -0.02em;
+        --r-heading-color: #eef9ff;
+        --r-main-color: #e5f3ff;
+        --r-link-color: #5eead4;
+        --r-link-color-hover: #99f6e4;
+        --r-background-color: #060c12;
+      }
+
+      .reveal {
+        background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.14), transparent 40%),
+          radial-gradient(circle at 80% 70%, rgba(45, 212, 191, 0.1), transparent 45%),
+          #060c12;
+      }
+
+      .title-kicker {
+        font-size: 0.9em;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #5eead4;
+      }
+
+      .subtitle {
+        font-size: 0.95em;
+        color: #b9d4ea;
+      }
+
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 18px;
+      }
+
+      .tag {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 0.65em;
+        color: #d7e7f7;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+        text-align: left;
+        align-items: start;
+      }
+
+      .split ul {
+        margin: 0;
+      }
+
+      .metric {
+        font-size: 1.2em;
+        font-weight: 600;
+        color: #5eead4;
+      }
+
+      .note {
+        color: #9bb6cc;
+        font-size: 0.75em;
+      }
+
+      .screen img {
+        max-height: 520px;
+        border-radius: 16px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      }
+
+      @media (max-width: 900px) {
+        .split {
+          grid-template-columns: 1fr;
+        }
+
+        .screen img {
+          max-height: 380px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <p class="title-kicker">Studi Produk</p>
+          <h1>Shortie</h1>
+          <p class="subtitle">URL shortener cepat dengan alias, opsi keamanan, dan analytics.</p>
+          <div class="tag-list">
+            <span class="tag">Fastify + TypeScript</span>
+            <span class="tag">Prisma + PostgreSQL</span>
+            <span class="tag">React + Vite</span>
+            <span class="tag">Tailwind + shadcn/ui</span>
+          </div>
+          <aside class="notes">
+            20d: Misi singkat dan keunikan Shortie (alias + analytics + opsi keamanan).
+          </aside>
+        </section>
+
+        <section>
+          <h2>Masalah & Tujuan</h2>
+          <div class="split">
+            <div>
+              <p class="metric">Berbagi link itu berantakan dan tidak terukur</p>
+              <ul>
+                <li>URL panjang terlihat kurang profesional.</li>
+                <li>Tim butuh manajemen link yang sederhana.</li>
+                <li>Analytics dasar sering tidak tersedia.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="metric">Tujuan</p>
+              <p>Buat short link cepat, lindungi bila perlu, dan tampilkan analytics jelas.</p>
+              <p class="note">Dibangun sebagai produk full-stack untuk portfolio.</p>
+            </div>
+          </div>
+          <aside class="notes">
+            25d: Jelaskan pain points dan tujuan produk.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Gambaran Produk</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Landing page publik untuk membuat link.</li>
+                <li>Opsi alias, password, dan expiry date.</li>
+                <li>Redirect instan dengan click tracking.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Dashboard untuk manajemen link.</li>
+                <li>Search, filter status, pagination.</li>
+                <li>Halaman analytics dengan chart.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            25d: Highlight alur end-to-end dari create sampai analytics.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Alur Pengguna</h2>
+          <div class="split">
+            <div>
+              <h3>Visitor</h3>
+              <p>Buka short link → redirect → klik tercatat.</p>
+            </div>
+            <div>
+              <h3>User</h3>
+              <p>Login → buat/kelola link → lihat analytics.</p>
+            </div>
+          </div>
+          <aside class="notes">
+            20d: Bedakan flow publik vs user terautentikasi.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Highlight Fitur</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Generator short code dengan alfabet aman.</li>
+                <li>Validasi alias + reserved keyword.</li>
+                <li>Password protection dan expiry handling.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Click count dan last-visit tracking.</li>
+                <li>Analytics: referrer, device, browser, OS.</li>
+                <li>Edit link dengan soft delete.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            30d: Pilih 2-3 highlight utama (security + analytics + management).
+          </aside>
+        </section>
+
+        <section>
+          <h2>Security & Validasi</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Pola alias (4-32 karakter).</li>
+                <li>Blocklist reserved keyword.</li>
+                <li>BCrypt password hashing (cost bisa diatur).</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Expired link mengembalikan status 410.</li>
+                <li>Better Auth untuk session API.</li>
+                <li>Allowlist publik hanya untuk create link.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            25d: Tunjukkan pertimbangan edge case dan akses kontrol.
+          </aside>
+        </section>
+
+        <section>
+          <h2>API Utama</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>POST /api/v1/links</li>
+                <li>GET /api/v1/links</li>
+                <li>GET /api/v1/links/:id</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>PATCH /api/v1/links/:id</li>
+                <li>DELETE /api/v1/links/:id</li>
+                <li>GET /api/v1/links/:id/analytics</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            20d: Overview API, sebutkan konsistensi dan typing.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Arsitektur & Stack</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>Fastify + TypeScript API.</li>
+                <li>Prisma ORM dengan schema PostgreSQL.</li>
+                <li>Better Auth untuk session.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>React + Vite SPA frontend.</li>
+                <li>Tailwind + shadcn/ui.</li>
+                <li>Chart.js untuk visual analytics.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="note">Backend bisa serve SPA build dengan static hosting dan fallback routing.</p>
+          <aside class="notes">
+            25d: Tekankan full-stack ownership dan monorepo workflow.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Data Model</h2>
+          <div class="split">
+            <div>
+              <ul>
+                <li>User, Session, Account, Verification untuk auth.</li>
+                <li>Url: shortCode, customAlias, passwordHash, expiresAt.</li>
+                <li>Metadata untuk preview link.</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li>Click: visitedAt, referrer, device, browser, OS.</li>
+                <li>Unique visitor via IP + user agent.</li>
+                <li>Index untuk query analytics.</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">
+            25d: Sorot desain Click table yang analytics-friendly.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Alur Demo</h2>
+          <ol>
+            <li>Buat link di Home (alias, expiry, password).</li>
+            <li>Buka short link untuk menunjukkan redirect + tracking.</li>
+            <li>Login dan tampilkan dashboard search/filter.</li>
+            <li>Buka analytics dan highlight chart.</li>
+          </ol>
+          <p class="note">Total waktu: 3-5 menit.</p>
+          <aside class="notes">
+            15d: Set ekspektasi urutan demo live.
+          </aside>
+        </section>
+
+        <section>
+          <section>
+            <h2>Product Screens</h2>
+            <p class="subtitle">Tekan tombol bawah untuk lihat tiap screen.</p>
+            <aside class="notes">
+              10d: Transisi ke visual walkthrough.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Landing Page</h3>
+            <img src="./screencapture-s-katon-dev-2026-01-30-08_08_33.jpg" alt="Landing page" />
+            <aside class="notes">
+              15d: Tunjukkan form create dan options drawer.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Short Link Result</h3>
+            <img src="./screencapture-s-katon-dev-2026-01-30-08_09_21.jpg" alt="Short link result" />
+            <aside class="notes">
+              10d: Tunjukkan copy + open buttons dan expiry.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Dashboard</h3>
+            <img src="./screencapture-s-katon-dev-dashboard-2026-01-30-08_09_39.jpg" alt="Dashboard" />
+            <aside class="notes">
+              20d: Tunjukkan search, filter status, edit/delete.
+            </aside>
+          </section>
+          <section class="screen">
+            <h3>Analytics</h3>
+            <img src="./screencapture-s-katon-dev-dashboard-links-analytics-2026-01-30-08_08_54.jpg" alt="Analytics" />
+            <aside class="notes">
+              20d: Highlight bucket switch dan top referrers/devices.
+            </aside>
+          </section>
+        </section>
+
+        <section>
+          <h2>Takeaways & Next Steps</h2>
+          <ul>
+            <li>Arsitektur siap produksi untuk URL shortener modern.</li>
+            <li>UX jelas untuk flow publik dan autentikasi.</li>
+            <li>Next: endpoint QR, email notifications, geo enrichment.</li>
+          </ul>
+          <p class="subtitle">Terima kasih. Siap demo atau diskusi detail.</p>
+          <aside class="notes">
+            20d: Tutup singkat dan ajak tanya jawab.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="../../dist/reveal.js"></script>
+    <script src="../../plugin/notes/notes.js"></script>
+    <script src="../../plugin/markdown/markdown.js"></script>
+    <script src="../../plugin/highlight/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        showHiddenSlides: true,
+        slideNumber: "c/t",
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
+    </script>
+  </body>
+</html>
