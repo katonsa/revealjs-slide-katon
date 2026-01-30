@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>CI4 CRUD Blog — Project Slide</title>
+
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<link rel="stylesheet" href="dist/theme/black.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section>
+					<p>Project Spotlight</p>
+					<h1>CI4 CRUD Blog</h1>
+					<p>Role‑based admin + public blog built with CodeIgniter 4</p>
+					<p>PHP 8.1 · CodeIgniter 4 · MySQL · RBAC</p>
+					<aside class="notes">
+						30–40s: One‑line problem/solution, scope, and why CI4 fits (fast MVC + clear routing).
+						Mention public blog + admin panel in one breath.
+					</aside>
+				</section>
+				<section>
+					<h2>What I built</h2>
+					<div class="r-hstack">
+						<div>
+							<ul>
+								<li>Session‑based auth with protected admin routes.</li>
+								<li>Role filter: admin vs writer permissions.</li>
+								<li>Posts CRUD with draft/publish workflow.</li>
+							</ul>
+						</div>
+						<div>
+							<ul>
+								<li>Automatic unique slug generation.</li>
+								<li>User management + role assignments.</li>
+							</ul>
+						</div>
+					</div>
+					<aside class="notes">
+						50–70s: Emphasize auth + RBAC, then CRUD flow.
+						Call out slug generation as a UX improvement and data integrity detail.
+					</aside>
+				</section>
+				<section>
+					<section>
+						<h2>Product Screens</h2>
+						<p>Press down to view each screen.</p>
+						<aside class="notes">
+							10s: Set expectation that each down arrow is a different part of the product.
+						</aside>
+					</section>
+					<section>
+						<h2>Public Home</h2>
+						<img src="images/home.png" alt="Public homepage list" />
+						<aside class="notes">
+							10s: Show recent posts list and author names; mention only published posts visible.
+						</aside>
+					</section>
+					<section>
+						<h2>Post Detail</h2>
+						<img src="images/blog-post.png" alt="Blog post detail page" />
+						<aside class="notes">
+							10s: Point out clean URL (slug) and content rendering.
+						</aside>
+					</section>
+					<section>
+						<h2>Admin Dashboard</h2>
+						<img src="images/admin-dashboard.png" alt="Admin dashboard" />
+						<aside class="notes">
+							15s: Show stats (total/published/draft) and role‑gated access.
+						</aside>
+					</section>
+					<aside class="notes">
+						30–40s: Walk through public view then admin dashboard; keep it moving.
+					</aside>
+				</section>
+			</div>
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="plugin/notes/notes.js"></script>
+		<script src="plugin/markdown/markdown.js"></script>
+		<script src="plugin/highlight/highlight.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+				showHiddenSlides: true,
+
+				slideNumber: 'c/t',
+
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+			});
+		</script>
+	</body>
+</html>
